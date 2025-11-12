@@ -1,0 +1,74 @@
+
+body{
+   font-size: large;
+} 
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    background-color: blue;
+    padding: 15px;
+    margin: 0; /*this is to alter margin*/
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+nav ul li a:hover {color: brown;
+
+}
+
+header{
+    text-align: center;
+    padding: 50px;
+    background: firebrick;
+
+}
+  h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: blue;
+
+ }
+
+
+    h2{
+      color: rgb(64, 175, 30);
+   }
+   h3{
+      color: blueviolet;
+      font-size: 25px;
+   }
+
+  h4{
+    font-size: small;
+    color:cadetblue
+ }
+  p{
+   color: brown;
+   font-style: italic;
+  }
+  #contact {
+   float: right;
+   margin: 0;
+  }
+ .grid-container {
+    dispay: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+    padding: 20px;
+
+ }
+
+ .project {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    background: fixed;
+    transition: transform 0.3s;
+ }
+ 
